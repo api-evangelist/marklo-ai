@@ -64,35 +64,46 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Marklo AI is a company surfaced as a portfolio company of forerunner-ventures and added to the API Evangelist network as a stub for enrichment. Sector: ai. This profile is a lead awaiting the enrichment pipeline.
+Marklo AI provides an agentic marketing workspace designed for modern retail brands. The platform offers a self‑planning marketing calendar that automatically generates and optimizes campaigns based on inventory, sales trends, and past performance. It aims to streamline content creation, schedule posts, and deliver data‑driven insights to boost brand visibility and conversion rates. Marklo AI is positioned as an AI‑powered solution for marketers seeking automated, intelligent campaign management.
 
-**Areas:** Company · Artificial Intelligence
+**Areas:** Company · Artificial Intelligence · Marketing · Automation · Retail
 
 ## Marklo AI on APIs.io
 
 Everything profiled for Marklo AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/marklo-ai/](https://apis.io/providers/marklo-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- Marklo MCP — Marklo MCP Server – Documentation provides API details for the Marklo agentic marketing workspace.
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://marklo.ai)
+- [Documentation](https://help.marklo.ai/)
+- [Getting started](https://help.marklo.ai/en/collections/1-getting-started)
+- [Pricing](https://marklo.ai/pricing)
+- [Sign up](https://app.marklo.ai/sign-up)
+- [Support](https://help.marklo.ai/en)
 - [Blog](https://marklo.ai/blog)
+- [Terms of service](https://marklo.ai/legal/terms)
+- [Privacy policy](https://marklo.ai/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 2.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 2.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 39.3 |
+| Discoverability | 46.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 0.7** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -115,6 +126,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
